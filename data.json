@@ -1,0 +1,184 @@
+{
+  "employers": [
+    {
+      "id": 1,
+      "name": "1-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Mustaqillik ko'chasi 1",
+      "phone": "+998 75 221 00 01",
+      "email": "maktab1.qarshi@gmail.com",
+      "vacancies": ["Matematika o'qituvchisi", "Ingliz tili o'qituvchisi", "Fizika o'qituvchisi"]
+    },
+    {
+      "id": 2,
+      "name": "2-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Navoi ko'chasi 5",
+      "phone": "+998 75 221 00 02",
+      "email": "maktab2.qarshi@gmail.com",
+      "vacancies": ["Kimyo o'qituvchisi", "Biologiya o'qituvchisi"]
+    },
+    {
+      "id": 3,
+      "name": "3-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Amir Temur ko'chasi 12",
+      "phone": "+998 75 221 00 03",
+      "email": "maktab3.qarshi@gmail.com",
+      "vacancies": ["Tarix o'qituvchisi", "Geografiya o'qituvchisi"]
+    },
+    {
+      "id": 4,
+      "name": "4-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Bog'ishamol ko'chasi 8",
+      "phone": "+998 75 221 00 04",
+      "email": "maktab4.qarshi@gmail.com",
+      "vacancies": ["Musiqa o'qituvchisi", "Jismoniy tarbiya o'qituvchisi"]
+    },
+    {
+      "id": 5,
+      "name": "5-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Yangi mahalla 3",
+      "phone": "+998 75 221 00 05",
+      "email": "maktab5.qarshi@gmail.com",
+      "vacancies": ["Informatika o'qituvchisi"]
+    },
+    {
+      "id": 6,
+      "name": "6-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Shayxontohur ko'chasi 2",
+      "phone": "+998 75 221 00 06",
+      "email": "maktab6.qarshi@gmail.com",
+      "vacancies": ["O'zbek tili va adabiyoti o'qituvchisi"]
+    },
+    {
+      "id": 7,
+      "name": "7-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Ipak yo'li 15",
+      "phone": "+998 75 221 00 07",
+      "email": "maktab7.qarshi@gmail.com",
+      "vacancies": ["Rus tili o'qituvchisi", "Matematika o'qituvchisi"]
+    },
+    {
+      "id": 8,
+      "name": "8-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Guliston ko'chasi 7",
+      "phone": "+998 75 221 00 08",
+      "email": "maktab8.qarshi@gmail.com",
+      "vacancies": ["Boshlang'ich sinf o'qituvchisi"]
+    },
+    {
+      "id": 9,
+      "name": "9-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Tinchlik ko'chasi 20",
+      "phone": "+998 75 221 00 09",
+      "email": "maktab9.qarshi@gmail.com",
+      "vacancies": ["Fizika o'qituvchisi", "Astronomiya o'qituvchisi"]
+    },
+    {
+      "id": 10,
+      "name": "10-maktab",
+      "type": "maktab",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Mehnat ko'chasi 11",
+      "phone": "+998 75 221 00 10",
+      "email": "maktab10.qarshi@gmail.com",
+      "vacancies": ["Ingliz tili o'qituvchisi", "Nemis tili o'qituvchisi"]
+    },
+    {
+      "id": 11,
+      "name": "Qarshi Neft-Gaz Korxonasi",
+      "type": "korxona",
+      "district": "Qarshi shahri",
+      "address": "Qarshi shahri, Sanoat ko'chasi 1",
+      "phone": "+998 75 225 10 01",
+      "email": "hr@qarshigas.uz",
+      "vacancies": ["Muhandis", "Texnik", "Iqtisodchi"]
+    },
+    {
+      "id": 12,
+      "name": "Muborak Gaz Qayta Ishlash Zavodi",
+      "type": "korxona",
+      "district": "Muborak tumani",
+      "address": "Muborak tumani, Sanoat zonasi",
+      "phone": "+998 75 232 00 01",
+      "email": "hr@muborakgaz.uz",
+      "vacancies": ["Kimyoviy muhandis", "Laborant", "Elektrik"]
+    },
+    {
+      "id": 13,
+      "name": "1-maktab",
+      "type": "maktab",
+      "district": "Shahrisabz tumani",
+      "address": "Shahrisabz, Markaziy ko'cha 1",
+      "phone": "+998 75 235 00 01",
+      "email": "maktab1.shahrisabz@gmail.com",
+      "vacancies": ["Tarix o'qituvchisi", "Matematika o'qituvchisi"]
+    },
+    {
+      "id": 14,
+      "name": "Kitob Tog' Metallurgiya Korxonasi",
+      "type": "korxona",
+      "district": "Kitob tumani",
+      "address": "Kitob tumani, Sanoat ko'chasi 5",
+      "phone": "+998 75 234 00 01",
+      "email": "hr@kitobmetall.uz",
+      "vacancies": ["Metallurg muhandis", "Iqtisodchi"]
+    },
+    {
+      "id": 15,
+      "name": "1-maktab",
+      "type": "maktab",
+      "district": "G'uzor tumani",
+      "address": "G'uzor tumani, Mustaqillik ko'chasi 3",
+      "phone": "+998 75 238 00 01",
+      "email": "maktab1.guzor@gmail.com",
+      "vacancies": ["Ingliz tili o'qituvchisi", "Biologiya o'qituvchisi"]
+    },
+    {
+      "id": 16,
+      "name": "Koson Paxta Tozalash Zavodi",
+      "type": "korxona",
+      "district": "Koson tumani",
+      "address": "Koson tumani, Zavod ko'chasi 1",
+      "phone": "+998 75 233 00 01",
+      "email": "hr@kosonpaxta.uz",
+      "vacancies": ["Texnolog", "Muxandis-mexanik"]
+    },
+    {
+      "id": 17,
+      "name": "1-maktab",
+      "type": "maktab",
+      "district": "Nishon tumani",
+      "address": "Nishon tumani, Markaziy ko'cha 2",
+      "phone": "+998 75 239 00 01",
+      "email": "maktab1.nishon@gmail.com",
+      "vacancies": ["Boshlang'ich sinf o'qituvchisi", "Informatika o'qituvchisi"]
+    },
+    {
+      "id": 18,
+      "name": "Dehqonobod Kimyo Zavodi",
+      "type": "korxona",
+      "district": "Dehqonobod tumani",
+      "address": "Dehqonobod tumani, Sanoat zonasi",
+      "phone": "+998 75 237 00 01",
+      "email": "hr@dehqonobodkimyo.uz",
+      "vacancies": ["Kimyoviy texnolog", "Laborant", "Muhandis"]
+    }
+  ]
+}

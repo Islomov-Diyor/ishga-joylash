@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Batafsil — Qashqadaryo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a href="employers.html" class="logo">Qashqadaryo Ish</a>
+    <ul>
+      <li><a href="employers.html">Ishga kirish</a></li>
+    </ul>
+    <button class="logout-btn" onclick="logoutUser()">Chiqish</button>
+  </nav>
+
+  <div class="container">
+    <a href="employers.html" class="btn btn-secondary" style="margin-bottom:1.5rem;display:inline-block;">← Orqaga</a>
+
+    <div class="detail-card">
+      <span id="employer-badge" class="card-badge"></span>
+      <h1 id="employer-name"></h1>
+
+      <div class="detail-info">
+        <p><strong>Tuman:</strong> <span id="employer-district"></span></p>
+        <p><strong>Manzil:</strong> <span id="employer-address"></span></p>
+        <p><strong>Telefon:</strong> <span id="employer-phone"></span></p>
+      </div>
+
+      <div class="vacancies-list">
+        <h3>Bo'sh ish o'rinlari</h3>
+        <ul id="vacancies-list"></ul>
+      </div>
+
+      <a href="#" id="apply-btn" class="btn btn-success" style="margin-top:1.5rem;display:inline-block;">
+        Ariza topshirish
+      </a>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="detail.js"></script>
+</body>
+</html>

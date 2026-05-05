@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ariza topshirish — Qashqadaryo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a href="employers.html" class="logo">Qashqadaryo Ish</a>
+    <ul>
+      <li><a href="employers.html">Ishga kirish</a></li>
+    </ul>
+    <button class="logout-btn" onclick="logoutUser()">Chiqish</button>
+  </nav>
+
+  <div class="container">
+    <a href="javascript:history.back()" class="btn btn-secondary" style="margin-bottom:1.5rem;display:inline-block;">← Orqaga</a>
+
+    <div class="apply-card">
+      <h1>Ariza topshirish</h1>
+      <p class="apply-target" id="apply-target"></p>
+
+      <div id="apply-alert" class="alert" style="display:none;"></div>
+
+      <form id="apply-form">
+        <div class="form-group">
+          <label for="apply-name">Ism va familiya</label>
+          <input type="text" id="apply-name" placeholder="Ismingizni kiriting" required />
+        </div>
+        <div class="form-group">
+          <label for="apply-phone">Telefon raqam</label>
+          <input type="tel" id="apply-phone" placeholder="+998 90 123 45 67" required />
+        </div>
+        <div class="form-group">
+          <label for="apply-speciality">Diplom ixtisosligi</label>
+          <input type="text" id="apply-speciality" placeholder="Masalan: Matematika o'qituvchisi" required />
+        </div>
+        <div class="form-group">
+          <label for="apply-message">Qisqa xat</label>
+          <textarea id="apply-message" placeholder="O'zingiz haqida qisqacha yozing..." required></textarea>
+        </div>
+        <button type="submit" id="submit-btn" class="btn btn-success">Ariza yuborish</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="auth.js"></script>
+  <script src="apply.js"></script>
+</body>
+</html>

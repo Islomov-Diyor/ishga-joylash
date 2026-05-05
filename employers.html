@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ish beruvchilar — Qashqadaryo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a href="employers.html" class="logo">Qashqadaryo Ish</a>
+    <ul>
+      <li><a href="employers.html">Ishga kirish</a></li>
+    </ul>
+    <button class="logout-btn" onclick="logoutUser()">Chiqish</button>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h1>Ish beruvchilar</h1>
+      <p>Qashqadaryo viloyatidagi maktablar va korxonalar</p>
+    </div>
+
+    <div class="filters">
+      <select id="filter-district">
+        <option value="">Barcha tumanlar</option>
+      </select>
+      <select id="filter-type">
+        <option value="">Barcha turlar</option>
+        <option value="maktab">Maktab</option>
+        <option value="korxona">Korxona</option>
+      </select>
+    </div>
+
+    <div class="cards-grid" id="cards-grid">
+      <p style="color:#888;">Yuklanmoqda...</p>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
